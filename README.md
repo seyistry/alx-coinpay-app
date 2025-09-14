@@ -1,50 +1,40 @@
-# Welcome to your Expo app 👋
+# CoinPay Fintech App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Process Overview
 
-## Get started
+1. **Screen Planning & Structure**
 
-1. Install dependencies
+   - Identified all required flows and screens: Splash, Onboarding, Registration, Account Setup, Account Verification, Pin Setup, Welcome, Login, Add Card, Home (Tab), Send, Receive, Spending, Support, Profile, and 404.
+   - Created a dedicated folder and `index.tsx` file for each screen under `app/screens/` for modularity and scalability.
 
-   ```bash
-   npm install
-   ```
+2. **Component Scaffolding**
 
-2. Start the app
+   - Scaffolded each screen as a functional React component using React Native.
+   - Used Expo vector icons for a modern, consistent UI across all screens.
 
-   ```bash
-   npx expo start
-   ```
+3. **Navigation Planning**
 
-In the output, you'll find options to open the app in a
+   - Planned to use React Navigation for stack and tab navigation, including 404 handling for unknown routes.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+4. **Manual Edits**
+   - Some screens were manually refined for design, icon choice, or layout improvements after initial scaffolding.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Challenges Encountered
 
-## Get a fresh project
+- **Icon Name Issues:**
 
-When you're ready, run:
+  - Not all icon names in Expo vector icons match the expected names (e.g., `adduser` is not valid for AntDesign; used `user` instead).
+  - Solution: Checked the available icon names and replaced with valid ones.
 
-```bash
-npm run reset-project
-```
+- **Component Consistency:**
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+  - Ensured all screens followed a consistent style and structure for maintainability.
 
-## Learn more
+- **Navigation Not Yet Implemented:**
+  - The navigation structure (stack/tab) is planned but not yet set up. This will connect all screens and handle the 404 page.
 
-To learn more about developing your project with Expo, look at the following resources:
+## Next Steps
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- Implement navigation using React Navigation.
+- Add real data and business logic to each screen.
+- Polish UI/UX for production readiness.
